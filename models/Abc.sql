@@ -1,0 +1,1 @@
+SELECT * FROM dc_dc_frontendtest_003.gs_test_warehouse_rdshft
